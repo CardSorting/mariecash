@@ -1,4 +1,4 @@
-# Layered Architecture Engine
+# MarieCash — Layered Architecture Engine
 
 A professional, high-performance execution engine designed for strictly layered software construction.
 
