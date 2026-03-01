@@ -29,7 +29,7 @@ class Terminal {
 
   async start() {
     console.log(
-      `\n${ANSI.bold}${ANSI.cyan}Layered Architecture Engine CLI${ANSI.reset}\n`,
+      `\n${ANSI.bold}${ANSI.cyan}MarieCash CLI${ANSI.reset}\n`,
     );
 
     this.rl.on("line", async (input) => {
